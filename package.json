@@ -1,0 +1,27 @@
+{
+  "name": "gomin-decision-draft",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:pages": "GITHUB_PAGES=1 NEXT_PUBLIC_API_BASE=https://web-seven-alpha-40.vercel.app next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "npx --yes tsx test/draft-structure.test.ts && npx --yes tsx test/corpus-structure.test.ts && npx --yes tsx test/api-errors.test.ts && npx --yes tsx test/xai-key.test.ts && npx --yes tsx test/review.test.ts && npx --yes tsx test/key-plan.test.ts && npx --yes tsx test/cases-classify.test.ts && npx --yes tsx test/draft-complete.test.ts"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "next": "^14.2.35",
+    "pdfjs-dist": "4.8.69",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/jszip": "^3.4.0",
+    "@types/node": "^20.17.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}
